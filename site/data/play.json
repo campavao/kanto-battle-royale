@@ -1,7 +1,47 @@
 {
- "readAt": "2026-11-27T05:23:42.349Z",
+ "readAt": "2026-11-28T14:05:11.224Z",
  "from": "2026-08-30T23:00:25.533Z",
  "sessions": [
+  {
+   "code": "55GJEC",
+   "at": "2026-11-28T11:17:53.322Z",
+   "end": "2026-11-28T11:21:09.766Z",
+   "secs": 196,
+   "door": "open",
+   "mode": "host",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [
+    "0.53.0"
+   ],
+   "installs": [
+    "8e930c97"
+   ],
+   "played": []
+  },
+  {
+   "code": "N575TY",
+   "at": "2026-11-28T11:04:01.652Z",
+   "end": "2026-11-28T11:04:03.088Z",
+   "secs": 1,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [
+    "0.53.0"
+   ],
+   "installs": [
+    "8e930c97"
+   ],
+   "played": []
+  },
   {
    "code": "P6U6P5",
    "at": "2026-11-27T01:12:23.553Z",
@@ -25770,6 +25810,18 @@
    ],
    "solo": 0,
    "checkins": 1,
+   "v": "0.53.0"
+  },
+  {
+   "id": "8e930c97",
+   "first": "2026-11-28T11:04:01.963Z",
+   "last": "2026-11-28T11:17:53.579Z",
+   "since": "2026-11-28",
+   "versions": [
+    "0.53.0"
+   ],
+   "solo": 0,
+   "checkins": 2,
    "v": "0.53.0"
   }
  ],
