@@ -1,11 +1,11 @@
 {
-  "readAt": "2026-11-28T14:05:10.943Z",
+  "readAt": "2026-12-02T11:08:14.006Z",
   "list": [
     {
       "tag": "v0.53.0",
       "name": "the bag works against a person",
       "at": "2026-09-19T19:02:55Z",
-      "dl": 651
+      "dl": 676
     },
     {
       "tag": "v0.52.0",
@@ -23,7 +23,7 @@
       "tag": "v0.50.1",
       "name": "a flight cannot be interrupted",
       "at": "2026-09-11T22:35:35Z",
-      "dl": 87
+      "dl": 88
     },
     {
       "tag": "v0.50.0",
@@ -95,7 +95,7 @@
       "tag": "v0.40.0",
       "name": "the bots can win",
       "at": "2026-08-28T12:43:41Z",
-      "dl": 800
+      "dl": 801
     },
     {
       "tag": "v0.39.0",
