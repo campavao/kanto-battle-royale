@@ -1,7 +1,37 @@
 {
- "readAt": "2026-12-05T22:58:47.944Z",
+ "readAt": "2026-12-06T03:51:10.973Z",
  "from": "2026-08-30T23:00:25.533Z",
  "sessions": [
+  {
+   "code": "GKRPQD",
+   "at": "2026-12-06T03:48:36.373Z",
+   "end": null,
+   "secs": null,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 1,
+   "joins": [],
+   "versions": [
+    "0.53.0"
+   ],
+   "installs": [
+    "8d1533b9"
+   ],
+   "played": [
+    {
+     "t": "2026-12-06T03:49:36.752Z",
+     "mode": "quick",
+     "trainers": 1,
+     "watching": 0,
+     "secs": null
+    }
+   ],
+   "live": true,
+   "exact": true
+  },
   {
    "code": "AQKDEU",
    "at": "2026-12-02T02:58:44.973Z",
@@ -25842,6 +25872,18 @@
    ],
    "solo": 0,
    "checkins": 3,
+   "v": "0.53.0"
+  },
+  {
+   "id": "8d1533b9",
+   "first": "2026-12-06T03:48:36.597Z",
+   "last": "2026-12-06T03:48:36.597Z",
+   "since": "2026-12-06",
+   "versions": [
+    "0.53.0"
+   ],
+   "solo": 0,
+   "checkins": 1,
    "v": "0.53.0"
   }
  ],
