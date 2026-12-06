@@ -1,12 +1,12 @@
 {
- "readAt": "2026-12-06T03:51:10.973Z",
+ "readAt": "2026-12-06T13:03:29.671Z",
  "from": "2026-08-30T23:00:25.533Z",
  "sessions": [
   {
    "code": "GKRPQD",
    "at": "2026-12-06T03:48:36.373Z",
-   "end": null,
-   "secs": null,
+   "end": "2026-12-06T03:54:19.114Z",
+   "secs": 343,
    "door": "open",
    "mode": "quick",
    "humans": 1,
@@ -29,7 +29,6 @@
      "secs": null
     }
    ],
-   "live": true,
    "exact": true
   },
   {
