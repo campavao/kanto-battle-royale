@@ -1,7 +1,47 @@
 {
- "readAt": "2026-12-17T20:29:51.405Z",
+ "readAt": "2026-12-18T04:44:08.987Z",
  "from": "2026-08-30T23:00:25.533Z",
  "sessions": [
+  {
+   "code": "WAN8XX",
+   "at": "2026-12-17T23:55:21.408Z",
+   "end": "2026-12-17T23:55:22.735Z",
+   "secs": 1,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [
+    "0.53.0"
+   ],
+   "installs": [
+    "14efdfda"
+   ],
+   "played": []
+  },
+  {
+   "code": "7MX5E3",
+   "at": "2026-12-17T23:54:54.882Z",
+   "end": "2026-12-17T23:55:19.433Z",
+   "secs": 25,
+   "door": "open",
+   "mode": "quick",
+   "humans": 1,
+   "together": 1,
+   "spectators": 0,
+   "matches": 0,
+   "joins": [],
+   "versions": [
+    "0.53.0"
+   ],
+   "installs": [
+    "14efdfda"
+   ],
+   "played": []
+  },
   {
    "code": "7HKQKX",
    "at": "2026-12-14T22:54:35.938Z",
@@ -25999,6 +26039,18 @@
    ],
    "solo": 4,
    "checkins": 1,
+   "v": "0.53.0"
+  },
+  {
+   "id": "14efdfda",
+   "first": "2026-12-17T23:54:55.209Z",
+   "last": "2026-12-17T23:55:21.704Z",
+   "since": "2026-12-18",
+   "versions": [
+    "0.53.0"
+   ],
+   "solo": 0,
+   "checkins": 2,
    "v": "0.53.0"
   }
  ],
